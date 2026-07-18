@@ -1,0 +1,201 @@
+:root {
+ #root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+/* Container for both cards */
+/* Container for both cards */
+/* Intro text above cards */
+/* Page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef4ff;  /* entire page background */
+}
+
+/* Welcome text */
+.login-welcome {
+  text-align: center;
+  margin: 30px 20px 20px 20px;  /* top, sides, bottom spacing */
+}
+
+.login-welcome h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.login-welcome p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Container for cards */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  /* cards start below welcome text */
+  gap: 50px;
+  flex-wrap: wrap;            /* responsive wrap */
+  padding: 0 20px 40px 20px; /* bottom padding for spacing */
+}
+
+/* Individual card */
+.login-card {
+  width: 400px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  background-color: #fff;    /* card background */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+/* Card images */
+.login-card-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* Card heading */
+.login-card h3 {
+  font-size: 1.6rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Text below card heading */
+.login-card-text {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 90%;
+}
+/* Form container */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: calc(100vh - 70px); /* full screen minus navbar */
+  padding-top: 40px;
+  background: #eef4ff;
+}
+
+/* Form styling */
+.register-form {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.register-form input:focus {
+  border-color: #646cff;
+  outline: none;
+}
+
+.register-form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #646cff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register-form button:hover {
+  background-color: #535bf2;
+}

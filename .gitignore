@@ -1,0 +1,3 @@
+node_modules/
+dataset/
+dl-model/model/vit_model.pth
